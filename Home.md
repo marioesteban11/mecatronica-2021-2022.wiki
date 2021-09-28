@@ -8,8 +8,10 @@
 
 Esto es una prueba. Esto es un texto en markdown...
 Hola
-\n 
 Hello
 
 
 Esto es un salto de linea
+
+Saltas de linea si dejas dos espacios al final  
+Esto esta otra linea
