@@ -12,5 +12,9 @@ Segunda prueba con en eslabón
 
 ![](https://raw.githubusercontent.com/marioesteban11/mecatronica-2021-2022/7a4a4371468e41aeb4b594fc7228a4eb38936752/wiki_fotos/eslabon_1.svg)
 
+
+Y por ultimo en estas pruebas iniciearemos el calcado del robot peper
+
+![](https://raw.githubusercontent.com/marioesteban11/mecatronica-2021-2022/0ea69052f3c97f05e564797adafcb35e5501a964/wiki_fotos/peper_calcar.svg)
 [Inkscape](https://inkscape.org/release/inkscape-1.1/)
 
