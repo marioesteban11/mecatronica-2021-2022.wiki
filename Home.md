@@ -2,7 +2,7 @@
 
 ## Primeras pruebas
 
-En este primer día estamos probando inkscape.
+### En este primer día estamos probando inkscape.
 
 Primera prueba, es una cabeza de un robot:
 
@@ -17,4 +17,26 @@ Y por ultimo en estas pruebas iniciearemos el calcado del robot peper
 
 ![](https://raw.githubusercontent.com/marioesteban11/mecatronica-2021-2022/0ea69052f3c97f05e564797adafcb35e5501a964/wiki_fotos/peper_calcar.svg)
 [Inkscape](https://inkscape.org/release/inkscape-1.1/)
+
+
+### En este segundo día estaremos haciendo pruebas con Freecad
+
+Primera prueba: COnseguir 3 vistas de nuestro proyecto 
+
+![](https://github.com/marioesteban11/mecatronica-2021-2022/blob/main/wiki_fotos/vistas_1.png)
+
+Practica 2, rotaciones y traslaciones de objetos
+
+![](https://github.com/marioesteban11/mecatronica-2021-2022/blob/main/wiki_fotos/can_doblada.png)
+
+Reto 3: Pieza de mecano
+
+![](https://github.com/marioesteban11/mecatronica-2021-2022/blob/main/wiki_fotos/pieza_de_mecano.png)
+
+Reto 4: Portapendrives
+
+![](https://github.com/marioesteban11/mecatronica-2021-2022/blob/main/wiki_fotos/pendrives.png)
+
+
+
 
